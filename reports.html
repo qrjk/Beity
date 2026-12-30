@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>الإحصائيات | Beity</title><link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="logo" href="purchases.html">Beity</a>
+    <nav class="main-nav"><a href="purchases.html">المشتريات</a><a class="active" href="reports.html">الإحصائيات</a><a href="add-invoice.html">إضافة فاتورة</a></nav>
+    <span class="user-label" id="navUser"></span>
+  </header>
+  <main class="container">
+    <div class="page-heading reports-heading"><h1>إحصائيات المصروفات الشهرية</h1>
+      <label class="year-select">السنة <select id="reportYear"></select></label>
+    </div>
+    <section class="stats-grid">
+      <article class="stat-card"><span>إجمالي المصروفات</span><strong id="totalSpent">٠ ر.ي</strong></article>
+      <article class="stat-card"><span>أعلى شهر إنفاقًا</span><strong id="highestMonth">—</strong></article>
+      <article class="stat-card"><span>أقل شهر إنفاقًا</span><strong id="lowestMonth">—</strong></article>
+      <article class="stat-card"><span>متوسط المصروف الشهري</span><strong id="monthlyAverage">٠ ر.ي</strong></article>
+    </section>
+    <section class="panel chart-panel"><div class="section-title"><h2>الصرف حسب الشهر (ر.ي)</h2><span class="muted">بحسب الفواتير المحفوظة</span></div>
+      <div id="monthlyChart" class="bar-chart empty-chart"><p>ستظهر الإحصائيات هنا بعد إضافة الفواتير.</p></div>
+    </section>
+    <section class="two-columns">
+      <article class="panel"><div class="section-title"><h2>أكثر المنتجات شراءً</h2><span class="muted">حسب عدد مرات الشراء</span></div><div id="topProducts" class="list-empty">لا توجد بيانات كافية حتى الآن.</div></article>
+      <article class="panel"><div class="section-title"><h2>متوسط قيمة الفاتورة</h2></div><div class="average-invoice"><strong id="invoiceAverage">٠ ر.ي</strong><p id="invoiceCount">لا توجد فواتير محفوظة بعد.</p></div></article>
+    </section>
+    <section class="panel price-comparison">
+  <div class="section-title">
+    <h2>مقارنة أسعار المنتجات</h2>
+    <span class="muted">متابعة تغير السعر مع الوقت</span>
+  </div>
+
+  <div class="field">
+    <label for="compareProduct">اختر المنتج</label>
+    <select id="compareProduct">
+      <option value="">لا توجد منتجات مسجلة بعد</option>
+    </select>
+  </div>
+
+  <div id="priceHistory" class="list-empty">
+    ستظهر مقارنة الأسعار بعد تسجيل المشتريات.
+  </div>
+</section>
+  </main>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="assets/supabase.js"></script>
+<script src="assets/app.js"></script>
+</body></html>

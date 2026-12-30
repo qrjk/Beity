@@ -1,0 +1,39 @@
+
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>إنشاء حساب | Beity</title>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body class="auth-page">
+  <main class="auth-card">
+    <h1 class="brand-welcome">أهلًا بك في Beity</h1>
+    <h2>إنشاء حساب جديد</h2>
+
+    <form id="registerForm">
+      <label for="newUsername">اسم المستخدم</label>
+      <input id="newUsername" autocomplete="username" required>
+
+      <label for="newEmail">البريد الإلكتروني</label>
+      <input id="newEmail" type="email" autocomplete="email" required>
+
+      <label for="newPassword">كلمة المرور</label>
+      <input id="newPassword" type="password" autocomplete="new-password" minlength="6" required>
+
+      <label for="confirmPassword">تأكيد كلمة المرور</label>
+      <input id="confirmPassword" type="password" autocomplete="new-password" minlength="6" required>
+
+      <button class="btn primary full" type="submit">إنشاء الحساب</button>
+    </form>
+
+    <p class="auth-switch">عندك حساب؟ <a href="index.html">تسجيل الدخول</a></p>
+    <p class="hint" id="registerMessage" aria-live="polite"></p>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="assets/supabase.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>إضافة فاتورة | Beity</title><link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <header class="topbar"><a class="logo" href="purchases.html">Beity</a>
+    <nav class="main-nav"><a href="purchases.html">المشتريات</a><a href="reports.html">الإحصائيات</a><a class="active" href="add-invoice.html">إضافة فاتورة</a></nav>
+    <span class="user-label" id="navUser"></span>
+  </header>
+  <main class="container invoice-container">
+    <div class="page-heading"><h1>إضافة فاتورة جديدة</h1><a href="purchases.html" class="back-link">العودة للمشتريات ←</a></div>
+    <form id="invoiceForm">
+      <section class="panel form-panel">
+        <h2>معلومات الفاتورة</h2>
+        <div class="form-two">
+          <div class="field"><label for="storeName">المحل / المتجر</label><input id="storeName" placeholder="اسم المحل (اختياري)"></div>
+          <div class="field"><label for="purchaseDate">تاريخ الشراء</label><input id="purchaseDate" type="date" required></div>
+        </div>
+      </section>
+      <section class="panel form-panel">
+        <div class="section-title"><h2>المنتجات المشتراة</h2><button type="button" class="btn outline small-btn" id="addProductRow">＋ إضافة منتج آخر</button></div>
+        <div class="product-table-wrap"><table class="product-entry-table"><thead><tr><th>اسم المنتج</th><th>الكمية</th><th>السعر للوحدة (ر.ي)</th><th>الإجمالي (ر.ي)</th><th></th></tr></thead><tbody id="productRows"></tbody></table></div>
+        <p class="small-note">أدخل كل منتج وسعره وقت الشراء؛ سيُستخدم ذلك لاحقًا في سجل الأسعار والإحصائيات.</p>
+      </section>
+      <section class="panel invoice-summary">
+        <div><span class="muted">إجمالي الفاتورة</span><strong id="invoiceTotal">٠ ر.ي</strong></div>
+        <div class="summary-actions"><button type="reset" class="btn outline">إلغاء</button><button type="submit" class="btn primary">حفظ الفاتورة</button></div>
+      </section>
+      <p id="invoiceMessage" class="form-message" aria-live="polite"></p>
+    </form>
+  </main>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="assets/supabase.js"></script>
+<script src="assets/app.js"></script>
+</body></html>
